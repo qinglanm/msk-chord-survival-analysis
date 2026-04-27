@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  <!-- CHANGE: Update this to your project title -->
+  <title>Instability Score Analysis | MSK-CHORD</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION BAR
+       CHANGE: Update the links if you add/remove sections
+  ════════════════════════════════════════════════ -->
+  <nav>
+    <a class="nav-brand" href="#">Instability Score Analysis</a>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#data">Data</a></li>
+      <li><a href="#methods">Methods</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#team">Team</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- ═══════════════════════════════════════════════
+       HERO — the big banner at the top
+       CHANGE: Everything in this section
+  ════════════════════════════════════════════════ -->
+  <main>
+    <section id="hero">    <!-- title, pitch, links -->
+      <span class="tag">MSK-CHORD · 2026</span>
+      <h1>Integrative Analysis of Structural Variation and Copy Number Alterations: Defining an Instability Score in Large-Scale Clinical Cohorts</h1>
+      <p class="lead">
+        By quantifying the genomic impact of structural rearrangements, we developed a novel Instability Score that serves as a robust prognostic biomarker across 24,944 cancer patients.
+      </p>
+      <div class="actions">
+        <a href="BIOSTAT629_final_report.pdf" class="btn primary">Read Report (PDF)</a>
+        <a href="https://github.com/qinglanm/msk-chord-survival-analysis" class="btn secondary">View Code ↗</a>
+      </div>
+      <div class="stats">
+        <div><strong>24,944</strong> Patients</div>
+        <div><strong>P < 10^-120</strong> Survival Sig.</div>
+        <div><strong>9p21</strong> Key Driver</div>
+      </div>
+    </section>
+
+    <section id="data">
+      <h2>Data Description</h2>
+      <p>
+        Our study utilizes the <strong>MSK-CHORD 2024</strong> cohort, the largest publicly available dataset integrating structural variants (SVs), copy number alterations (CNAs), clinical patient data and clinical sample data. We focused on the relationship between physical genomic shattering and downstream transcriptional or dosage effects.
+      </p>
+    </section>
+
+    <section id="methods">
+      <h2>Methods</h2>
+      <p>
+        We calculated a <strong>Instability Score</strong> by aggregating copy number magnitudes across recurrent SV hotspots. Statistical robustness was ensured using <strong>Kolmogorov-Smirnov tests</strong> for correlation density divergence and <strong>Kruskal-Wallis tests</strong> for pan-cancer heterogeneity.
+      </p>
+    </section>
+
+    <section id="results">
+      <h2>Results</h2>
+      <figure>
+        <p class="fig-finding">High genomic instability is linked to late-stage prostate cancer differentiation.</p>
+        <img src="figures/Instability_score_prostate_cancer.png" alt="Instability Score by Gleason Grade">
+        <figcaption>Figure 1. Comparison across Gleason Grades reveals an explosive increase in genomic turbulence at Grade 10.</figcaption>
+      </figure>
+
+      <figure>
+        <p class="fig-finding">The Instability Score identifies a 40-month survival gap.</p>
+        <img src="figures/Survival_plot.png" alt="Kaplan-Meier Survival Plot">
+        <figcaption>Figure 2. Kaplan-Meier survival curves demonstrating the prognostic power of the Instability Score.</figcaption>
+      </figure>
+    </section>
+
+    <section id="team">
+      <h2>Author</h2>
+      <p><strong>Qinglan Ouyang</strong></p>
+      <p>PhD Student, University of Michigan</p>
+    </section>
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+       CHANGE: Update your contact email
+       Do NOT remove the data access note — MSK-CHORD is controlled access
+  ════════════════════════════════════════════════ -->
+  <footer>
+    <p>
+      Patient-level MSK-CHORD data are available through
+      <a href="https://cbioportal.org">cBioPortal</a>
+      under controlled access. Analysis code is freely available.
+    </p>
+    <p>
+      Questions? <a href="mailto:qinglanm@umich.edu">qinglanm@umich.edu</a>
+    </p>
+  </footer>
+
+</body>
+</html>
